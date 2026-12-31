@@ -24,7 +24,7 @@
       <img src="https://cdn-icons-png.flaticon.com/256/1384/1384060.png" height="50"/></a> &nbsp;
     <a href="https://leetcode.com/u/11Hemeda">
       <img src="https://leetcode.com/static/images/LeetCode_logo_rvs.png" height="50"/></a> &nbsp;
-    <a href="https://codeforces.com/profile/B_UNNY">
+    <a href="https://codeforces.com/profile/-Hemeda">
       <img src="https://cdn.iconscout.com/icon/free/png-256/free-code-forces-logo-icon-svg-png-download-2944796.png" height="50"/></a>
   </p>
 
